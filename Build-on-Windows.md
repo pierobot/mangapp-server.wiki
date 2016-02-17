@@ -42,7 +42,7 @@ mylibs
 ```
 * Open the CMake GUI and supply it with the source directory. Add ``/build`` to the ``where to build the binaries`` path.
 * Click ``Configure`` and an error should come up saying ``Could NOT find ZLIB (missing: ZLIB_LIBRARY ZLIB_INCLUDE_DIR)``. 
-* You should see a bunch of red items in a list, look for ``ZLIB_LIBRARY``, click on it and then click on the ``...`` button to the right most side. Point it to ``mylibs/zlib/lib/zlibstat.lib``. Find ``ZLIB_INCLUDE_DIR`` and point it to ``mylibs/zlib/include``.
+* You should see a bunch of red items in a list, look for ``ZLIB_LIBRARY``, click on it and then click on the ``...`` button to the right most side. Point it to ``mylibs/zlib/lib/zlibstatic.lib``. Find ``ZLIB_INCLUDE_DIR`` and point it to ``mylibs/zlib/include``.
 * Click ``Configure`` once again. This time you should not get any errors.
 * Click on ``Generate`` button.
 * From the current libzip directory, go into the ``lib`` folder, and you should see ``zip.h``. Copy it to ``mylibs/libzip/include``.
