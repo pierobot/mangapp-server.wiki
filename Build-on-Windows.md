@@ -62,8 +62,8 @@ mylibs
 
 #####Boost and ICU
 Google how to build Boost with ICU on Windows and copy the appropriate headers and libraries to their respective ``/lib/xxx/include`` and ``/lib/xx/lib`` path.</br>
-If you've already build boost then create the environment variables ``BOOST_LIBRARYDIR`` and ``BOOST_ROOT`` and set them to their appropriate paths. </br>
-If you do not want to build icu or boost from source, you can find precompiled libraries here: </br>
+If you've already build boost then create the environment variables ``BOOST_LIBRARYDIR`` and ``BOOST_ROOT`` and set them to their appropriate paths.</br>
+If you do not want to build icu or boost from source, you can find precompiled libraries here:</br>
     http://www.npcglib.org/~stathis/blog/precompiled-boost/ </br>
     http://www.npcglib.org/~stathis/blog/precompiled-icu/ </br>
     Make sure you download the ``MSVC 2013`` versions. </br>
