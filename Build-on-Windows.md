@@ -22,14 +22,14 @@ mylibs
     lib
 ```
 
-Download zlib from http://zlib.net/. Once you've extracted the archive, go inside the folder and then into ``contrib/vstudio/v11`` and open the solution file ``zlibvc.sln``. </br>
-Set the configuration type to ``ReleaseWithoutAsm`` and set the platform to whatever your heart desires. </br>
-From the Solution Explorer on the left hand side, right-click ``zlibstat``, and click ``Build``. </br>
-If all went right, the output log should indicate the path of the resulting ``zlibstat.lib`` file. </br>
-Copy ``zlibstat.lib`` to the folder we created earlier ``mylibs/zlib/lib``. </br>
-Go back three directories into the zlib folder you extracted. You should see ``zconf.h`` and ``zlib.h``. Copy these files to ``mylibs/zlib/include``. </br>
+* Download zlib from http://zlib.net/. Once you've extracted the archive, go inside the folder, open the CMake GUI, point the source path to this directory. For the ``where to build`` path simply copy the source path and append ``/build`` to it. 
+* Click ``Configure``. Set ``INSTALL_INC_DIR`` to ``mylibs/zlib/include`` and ``LIBRARY_OUTPUT_PATH`` to ``mylibs/zlib/lib``.
+* Click ``Generate``. In the zlib folder you extracted, there should now be a folder named ``build``. Go into that and open ``zlib.sln``.
+* Set the solution configuration to ``Release``.
+* In the ``Solution Explorer`` you should see a project called ``zlibstatic``. Right-click it and click on ``Build``.
 
-Download libzip from http://www.nih.at/libzip/. Once you've extracted the archive, go into the folder and then into lib. Open ``CMakeLists.txt``, find the following lines, and remove all the ``#`` characters: 
+* Download libzip from http://www.nih.at/libzip/. Once you've extracted the archive, go into the folder and then into ``lib``. 
+* Open ``CMakeLists.txt``, find the following lines, and remove all the ``#`` characters: 
 ```
 #ADD_LIBRARY(zipstatic STATIC ${LIBZIP_SOURCES} ${LIBZIP_EXTRA_FILES} ${LIBZIP_OPSYS_FILES})
 #SET_TARGET_PROPERTIES(zipstatic PROPERTIES VERSION 3.0 SOVERSION 3 )
@@ -39,22 +39,24 @@ Download libzip from http://www.nih.at/libzip/. Once you've extracted the archiv
 #  ARCHIVE DESTINATION lib
 #  LIBRARY DESTINATION lib)
 ```
-Open the CMake GUI and supply it with the source directory. Add ``/build`` to the ``where to build the binaries`` path.</br>
-Click ``Configure`` and an error should come up saying ``Could NOT find ZLIB (missing: ZLIB_LIBRARY ZLIB_INCLUDE_DIR)``. </br>
-You should see a bunch of red items in a list, look for ``ZLIB_LIBRARY``, click on it and then click on the ``...`` button to the right most side. Point it to ``mylibs/zlib/lib/zlibstat.lib``. </br>
-Find ``ZLIB_INCLUDE_DIR`` and point it to ``mylibs/zlib/include``. </br>
-Click ``Configure`` once again. This time you should not get any errors. Now click on ``Generate`` button. </br>
-From the current libzip directory, go into the lib folder, and you should see ``zip.h``. Copy it to ``mylibs/libzip/include``. </br>
-Go into the build directory and copy ``zipconf.h`` to ``/mylibs/libzip/include``. </br>
-Go to the source path and into the ``build`` folder, open the solution file ``libzip.sln``. </br>
-Set the configuration type to Release, and the platform to what you chose with zlib. </br>
-Build the library with the same steps you used for zlib. </br>
-Copy ``zipstatic.lib`` to ``/mylibs/libzip/lib``
+* Open the CMake GUI and supply it with the source directory. Add ``/build`` to the ``where to build the binaries`` path.
+* Click ``Configure`` and an error should come up saying ``Could NOT find ZLIB (missing: ZLIB_LIBRARY ZLIB_INCLUDE_DIR)``. 
+* You should see a bunch of red items in a list, look for ``ZLIB_LIBRARY``, click on it and then click on the ``...`` button to the right most side. Point it to ``mylibs/zlib/lib/zlibstat.lib``. Find ``ZLIB_INCLUDE_DIR`` and point it to ``mylibs/zlib/include``.
+* Click ``Configure`` once again. This time you should not get any errors.
+* Click on ``Generate`` button.
+* From the current libzip directory, go into the ``lib`` folder, and you should see ``zip.h``. Copy it to ``mylibs/libzip/include``.
+* Go into the ``build`` directory and copy ``zipconf.h`` to ``/mylibs/libzip/include``.
+* Go to the source path and into the ``build`` folder, and open the solution file ``libzip.sln``.
+* Set the configuration type to Release.
+* In the ``Solution Explorer`` you'll see a project called ``zipstatic``. Build it.
+* Copy ``zipstatic.lib`` to ``/mylibs/libzip/lib``.
 
-Download the unrar source from http://www.rarlab.com/rar_add.htm. Extract it. Go into the unrar folder and open ``UnRARDll.vcproj``.</br>
-In the Solution Explorer, right click the UnRAR project, and click on Properties. Change the Configuration to Release and set the Platform to the same as zlib and libzip. </br>
-Under General, change the target extension to ``.lib`` and under Project Defaults, the Configuration Type to ``Static library``.
-Build the library, copy all the ``.hpp`` files to ``mylibs/unrar/include/unrar``, and copy ``UnRAR.lib`` to ``/mylibs/unrar/lib``.
+* Download the unrar source from http://www.rarlab.com/rar_add.htm. Extract it. Go into the unrar folder and open ``UnRARDll.vcproj``.
+* Change the configuration to Release.
+* In the Solution Explorer, right click the UnRAR project, and click on Properties.
+* Under ``General``, change the target extension to ``.lib`` and under ``Project Defaults``, the Configuration Type to ``Static library``.
+* Build the library.
+* Copy all the ``.hpp`` files to ``mylibs/unrar/include/unrar``, and copy ``UnRAR.lib`` to ``/mylibs/unrar/lib``.
 
 Google how to build Boost with ICU on Windows and copy the appropriate headers and libraries to their respective ``/lib/xxx/include`` and ``/lib/xx/lib`` path.
 If you do not want to build icu or boost from source, you can find precompiled libraries here: </br>
@@ -63,8 +65,9 @@ If you do not want to build icu or boost from source, you can find precompiled l
     Make sure you download the ``MSVC 2013`` versions. </br>
 
 We now have all the library dependencies taken care of.
-Clone this repository somewhere, open the CMake GUI and point the source directory to it. Like before, add ``/build`` to the ``where to build the binaries`` path. </br>
-Click on Configure and you'll get some errors. Do the same as we did earlier and point each individual missing path to the appropriate ones we created in ``/mylibs``. </br>
-If all went well, there should no longer be any errors. Click on Generate and open ``mangapp-server.sln`` in the ``build`` directory. </br>
-Set the configuration type to Release and the platform to the same as earlier.
-Build the project and if all went well, you should have a shiny ``mangapp-server.exe``.
+* Clone this repository somewhere, open the CMake GUI and point the source directory to it. Like before, add ``/build`` to the ``where to build the binaries`` path.
+* Click on ``Configure`` and you'll get some errors. 
+* Do the same as we did earlier and point each individual missing path to the appropriate ones we created in ``/mylibs``. For example, for ``ZLIB_INCLUDE_DIR`` set it to ``mylibs/zlib/include`` and set ``ZLIB_LIBRARY`` to ``mylibs/zlib/lib/zlibstatic.lib``
+* Click on Generate and open ``mangapp-server.sln`` in the ``build`` directory.
+* Set the configuration type to Release.
+* Build the project and, if all went well, you should have a shiny ``mangapp-server.exe``.
