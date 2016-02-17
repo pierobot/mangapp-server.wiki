@@ -61,7 +61,8 @@ mylibs
 * Copy all the ``.hpp`` files to ``mylibs/unrar/include/unrar``, and copy ``UnRAR.lib`` to ``/mylibs/unrar/lib``.</br>
 
 #####Boost and ICU
-Google how to build Boost with ICU on Windows and copy the appropriate headers and libraries to their respective ``/lib/xxx/include`` and ``/lib/xx/lib`` path.
+Google how to build Boost with ICU on Windows and copy the appropriate headers and libraries to their respective ``/lib/xxx/include`` and ``/lib/xx/lib`` path.</br>
+If you've already build boost then create the environment variables ``BOOST_LIBRARYDIR`` and ``BOOST_ROOT`` and set them to their appropriate paths. </br>
 If you do not want to build icu or boost from source, you can find precompiled libraries here: </br>
     http://www.npcglib.org/~stathis/blog/precompiled-boost/ </br>
     http://www.npcglib.org/~stathis/blog/precompiled-icu/ </br>
