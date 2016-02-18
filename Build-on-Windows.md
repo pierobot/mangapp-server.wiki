@@ -4,10 +4,10 @@ Install CMake for Windows if you haven't already. https://cmake.org/download/
 For the sake of organization, create an easily accessible folder with the following structure:
 ```
 mylibs
-  icu (if using precompiled)
+  icu (if not using precompiled)
     include
     lib
-  boost (if using precompiled)
+  boost (if not using precompiled)
     include
     lib
   zlib
