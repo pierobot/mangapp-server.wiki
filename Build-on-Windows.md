@@ -1,4 +1,4 @@
-###Windows (VS 2013)
+###Windows (Visual Studio)
 Install CMake for Windows if you haven't already. https://cmake.org/download/
 
 For the sake of organization, create an easily accessible folder with the following structure:
@@ -66,7 +66,7 @@ If you've already build boost then create the environment variables ``BOOST_LIBR
 If you do not want to build icu or boost from source, you can find precompiled libraries here:
 * http://www.npcglib.org/~stathis/blog/precompiled-boost/
 * http://www.npcglib.org/~stathis/blog/precompiled-icu/
-* Make sure you download the ``MSVC 2013`` versions.
+* Make sure you download the **correct** version.
 
 #####mangapp-server
 We now have all the library dependencies taken care of.
