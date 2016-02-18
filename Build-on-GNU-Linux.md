@@ -1,7 +1,7 @@
 #####GNU/Linux
 Install icu, boost, zlib, libzip, and unrar if you haven't already. </br>
 ```
-sudo apt-get install build-essential libicu-dev libboost-dev zlib1g-dev libzip-dev 
+sudo apt-get install build-essential cmake libicu-dev libboost-dev zlib1g-dev libzip-dev 
 ```
 Download, build, and install the unrar library.
 ```
