@@ -10,6 +10,9 @@ mylibs
   boost (if not using precompiled)
     include
     lib
+  openssl(if not using precompiled)
+    include
+    lib
   zlib
     include
     lib
@@ -67,6 +70,9 @@ If you do not want to build icu or boost from source, you can find precompiled l
 * http://www.npcglib.org/~stathis/blog/precompiled-boost/
 * http://www.npcglib.org/~stathis/blog/precompiled-icu/
 * Make sure you download the **correct** version.
+#####OpenSSL
+If you're building with TLS/SSL support, then you'll need the OpenSSL libraries and headers.
+Just like the above, you can obtain these precompiled from http://www.npcglib.org/~stathis/blog/precompiled-openssl/
 
 #####mangapp-server
 We now have all the library dependencies taken care of.
