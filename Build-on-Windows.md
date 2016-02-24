@@ -1,4 +1,5 @@
 ###Windows (Visual Studio)
+I've tested and been able to compile on 2013 and 2015.
 Install CMake for Windows if you haven't already. https://cmake.org/download/
 
 For the sake of organization, create an easily accessible folder with the following structure:
