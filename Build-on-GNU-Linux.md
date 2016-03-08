@@ -1,11 +1,7 @@
 #####GNU/Linux
-Install icu, boost, zlib, libzip, and unrar if you haven't already. </br>
+Install icu, boost, zlib, libzip, unrar, and OpenSSL if you haven't already. </br>
 ```
-sudo apt-get install build-essential cmake libicu-dev libboost-dev zlib1g-dev libzip-dev 
-```
-If you're going to build with TLS/SSL support, then you'll need OpenSSL.
-```
-sudo apt-get install libssl-dev
+sudo apt-get install build-essential cmake libicu-dev libboost-dev zlib1g-dev libzip-dev libssl-dev 
 ```
 Download, build, and install the unrar library.
 ```
