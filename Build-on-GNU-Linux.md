@@ -1,3 +1,5 @@
+###This hasn't been updated for mstch and opencv.
+
 #####GNU/Linux
 Install icu, boost, zlib, libzip, unrar, and OpenSSL if you haven't already. </br>
 ```
