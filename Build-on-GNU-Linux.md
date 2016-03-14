@@ -7,9 +7,13 @@ echo 'deb-src http://ppa.launchpad.net/george-edison55/precise-backports/ubuntu 
 exit
 sudo apt-get update
 ```
-Install git, icu, boost, zlib, libzip, unrar, and OpenSSL if you haven't already. </br>
+Install git, icu, boost, zlib, and OpenSSL if you haven't already. </br>
 ```
-sudo apt-get install build-essential git cmake libicu-dev libboost-all-dev zlib1g-dev libzip-dev libssl-dev 
+sudo apt-get install build-essential git cmake libicu-dev libboost-all-dev zlib1g-dev libssl-dev
+```
+Download, build, and install libzip
+```
+wget http://www.nih.at/libzip/libzip-1.1.2.tar.gz && tar -zxvf libzip-1.1.2.tar.gz && cd libzip-1.1.2 && cmake . && make && sudo make install && sudo cp zipconf.h /usr/local/include && cd ..
 ```
 Download, build, and install the unrar library.
 ```
