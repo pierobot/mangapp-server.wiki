@@ -1,6 +1,10 @@
 ###This hasn't been updated for mstch and opencv.
 
 #####GNU/Linux
+If your distribution has an old version of cmake you can do the following to get cmake 3.x without building it yourself
+```
+sudo apt-add-repository ppa:george-edison55/precise-backports
+```
 Install icu, boost, zlib, libzip, unrar, and OpenSSL if you haven't already. </br>
 ```
 sudo apt-get install build-essential cmake libicu-dev libboost-dev zlib1g-dev libzip-dev libssl-dev 
