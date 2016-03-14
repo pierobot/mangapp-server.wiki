@@ -9,7 +9,7 @@ sudo apt-get update
 ```
 Install git, icu, boost, zlib, libzip, unrar, and OpenSSL if you haven't already. </br>
 ```
-sudo apt-get install build-essential git cmake libicu-dev libboost-dev zlib1g-dev libzip-dev libssl-dev 
+sudo apt-get install build-essential git cmake libicu-dev libboost-all-dev zlib1g-dev libzip-dev libssl-dev 
 ```
 Download, build, and install the unrar library.
 ```
