@@ -9,9 +9,9 @@ echo 'deb-src http://ppa.launchpad.net/george-edison55/precise-backports/ubuntu 
 exit
 sudo apt-get update
 ```
-Install icu, boost, zlib, libzip, unrar, and OpenSSL if you haven't already. </br>
+Install git, icu, boost, zlib, libzip, unrar, and OpenSSL if you haven't already. </br>
 ```
-sudo apt-get install build-essential cmake libicu-dev libboost-dev zlib1g-dev libzip-dev libssl-dev 
+sudo apt-get install build-essential git cmake libicu-dev libboost-dev zlib1g-dev libzip-dev libssl-dev 
 ```
 Download, build, and install the unrar library.
 ```
