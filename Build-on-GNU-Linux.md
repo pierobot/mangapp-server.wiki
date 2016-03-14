@@ -19,7 +19,7 @@ wget http://www.rarlab.com/rar/unrarsrc-5.3.11.tar.gz && tar -zxvf unrarsrc-5.3.
 ```
 Download, build, and install the mstch library.
 ```
-git clone https://github.com/no1msd/mstch && cd mstch && mkdir build && cd build && cmake ../. && make && make install
+git clone https://github.com/no1msd/mstch && cd mstch && mkdir build && cd build && cmake ../. && make && sudo make install
 ```
 Download this project and compile. 
 ```
