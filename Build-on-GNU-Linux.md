@@ -3,7 +3,10 @@
 #####GNU/Linux
 If your distribution has an old version of cmake you can do the following to get cmake 3.x without building it yourself
 ```
-sudo apt-add-repository ppa:george-edison55/precise-backports
+sudo -i
+echo 'deb http://ppa.launchpad.net/george-edison55/precise-backports/ubuntu precise main 
+deb-src http://ppa.launchpad.net/george-edison55/precise-backports/ubuntu precise main " >> vim /etc/apt/sources.list
+exit
 sudo apt-get update
 ```
 Install icu, boost, zlib, libzip, unrar, and OpenSSL if you haven't already. </br>
