@@ -1,4 +1,4 @@
-#####GNU/Linux
+#####Debian
 If your distribution has an old version of cmake you can do the following to get cmake 3.x without building it yourself
 ```
 sudo -i
