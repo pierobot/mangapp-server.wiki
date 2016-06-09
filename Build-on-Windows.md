@@ -64,7 +64,7 @@ mylibs
 * In the Solution Explorer, right click the UnRAR project, and click on Properties.
 * Under ``General``, change the target extension to ``.lib`` and under ``Project Defaults``, the Configuration Type to ``Static library``.
 * Build the library.
-* Copy all the ``.hpp`` files to ``mylibs/unrar/include/unrar``, and copy ``UnRAR.lib`` to ``/mylibs/unrar/lib``.</br>
+* Copy ``dll.hpp`` to ``mylibs/unrar/include/unrar``, and copy ``UnRAR.lib`` to ``/mylibs/unrar/lib``.</br>
 
 #####Boost and ICU
 Google how to build Boost with ICU on Windows and copy the appropriate headers and libraries to their respective ``/lib/xxx/include`` and ``/lib/xx/lib`` path.</br>
