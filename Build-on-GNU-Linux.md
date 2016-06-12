@@ -1,7 +1,7 @@
 #####Arch
 Install everything already available as a package
 ```
-sudo pacman -S boost cmake git icu libunrar opencv openssl zlib
+sudo pacman -S boost cmake git icu libunrar libzip opencv openssl zlib
 ```
 Install the mstch library
 ```
