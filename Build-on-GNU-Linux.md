@@ -1,3 +1,17 @@
+#####Arch
+Install everything already available as a package
+```
+sudo pacman -S boost cmake git icu libunrar opencv openssl zlib
+```
+Install the mstch library
+```
+git clone https://github.com/no1msd/mstch && cd mstch && mkdir build && cd build && cmake ../. && make && sudo make install
+```
+Download this project and compile. 
+```
+git clone https://github.com/pierobot/mangapp-server && cd mangapp-server && mkdir build && cd build && cmake ../. && make
+```
+
 #####Debian
 If your distribution has an old version of cmake you can do the following to get cmake 3.x without building it yourself
 ```
